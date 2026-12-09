@@ -38,7 +38,6 @@ assets/
     brand/                    Wordmark pieces (wordmark-*.webp) and the logo mark (logo-mark.png)
     illustrations/            Gateway card illustrations (school, rocket, compass)
     partner-logos/            Partner school logos
-    photos/                   Message section photos: <page>.webp for web, <page>-mobile.webp for mobile
 ```
 
 `index.html` also has a small script in the `<head>`. It runs the first-visit intro animation and is skipped when a visitor comes back with `?home`.
