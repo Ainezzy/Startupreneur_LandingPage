@@ -60,7 +60,7 @@ assets/
 
 These are placeholders. The full request list is here: https://claude.ai/artifact/MuNzntMQ6i74cygSYtj7oS
 
-1. **Teacher quotes:** real quotes for "What teachers say" on `school.html`. The current ones are samples.
+1. **Teacher quotes:** the 12 quotes in "What teachers say" on `school.html` are real, from training feedback forms. Each teacher's OK to be quoted is still needed before launch.
 2. **Get app:** App Store and Google Play links. Every "Get app" button points to the web app for now.
 3. **QR code:** a real QR image for the footer and `own.html`. The current pattern is decorative.
 4. **Log in / Create account:** confirm whether they should open specific screens. They point to the web app's home page for now.
