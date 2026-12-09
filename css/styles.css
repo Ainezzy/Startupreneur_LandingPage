@@ -1,4 +1,4 @@
-@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/poppins-400.woff2) format("woff2")}@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/poppins-500.woff2) format("woff2")}@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url(../fonts/poppins-600.woff2) format("woff2")}
+@font-face{font-family:"Poppins";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/poppins-400.woff2) format("woff2")}@font-face{font-family:"Poppins";font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/poppins-500.woff2) format("woff2")}@font-face{font-family:"Poppins";font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/poppins-600.woff2) format("woff2")}
 :root{
   /* Startupreneur Design Guideline colours */
   --ink:#191919;--ink-2:#7B746E;--brand:#E32E0F;--gold:#FFAD08;
@@ -925,4 +925,4 @@ html.lenis,html.lenis body{height:auto}
 .js .in .rvi{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.js .rvi{transform:none;transition:opacity 300ms ease}}
 /* cursor: the faceted rocket (user art), nose is the click point; text fields keep the text cursor */
-@media (hover:hover) and (pointer:fine){*:not(input):not(textarea){cursor:url(../icons/cursor-64.png) 1 2,auto!important;cursor:image-set(url(../icons/cursor-64.png) 1x,url(../icons/cursor-128.png) 2x) 1 2,auto!important}}
+@media (hover:hover) and (pointer:fine){*:not(input):not(textarea){cursor:url(../assets/icons/cursor-64.png) 1 2,auto!important;cursor:image-set(url(../assets/icons/cursor-64.png) 1x,url(../assets/icons/cursor-128.png) 2x) 1 2,auto!important}}
