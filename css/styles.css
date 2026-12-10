@@ -873,6 +873,88 @@ section.tag .tagline,section.tag .tagline.wide{max-width:960px;margin:0 auto;pad
 @media (max-width:639px){section.tag .tcard{min-height:360px;padding:64px 24px}}
 .car .who b{color:var(--ink-2)}
 
+/* round 44 */
+.backers{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:40px}
+.backers span{font-size:12px;line-height:16px;font-weight:500;color:var(--ink-2)}
+.backers img{height:40px;width:auto}
+@media (max-width:639px){.backers{margin-top:32px;gap:12px}.backers img{height:32px}}
+.qr img.code{display:block;width:64px;height:64px;padding:4px;background:#fff;object-fit:contain;image-rendering:pixelated}
+.foot nav{align-items:center}
+.foot .soc{display:inline-flex;align-items:center;gap:16px;margin-left:auto}
+.foot .soc a{display:inline-flex;align-items:center;justify-content:center;color:var(--on-dark)}
+.foot .soc .sdmark img{height:24px;width:auto}
+.foot .soc .fb svg{width:24px;height:24px}
+.sdl,.dxl{color:inherit;text-decoration:none;transition:color 200ms ease}
+.dxl{font-weight:600}
+.sdl:focus-visible,.dxl:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:2px}
+.dx a.dxl{color:var(--ink);text-decoration:none}
+@media (hover:hover) and (pointer:fine){
+.sdl:hover,.dxl:hover,.dx a.dxl:hover,.foot small .sdlink:hover{color:#BC0C11}
+.foot .soc a:hover{color:#fff}
+.foot .soc .sdmark:hover{opacity:.85}
+}
+/* quote cards: school logo placeholder + school name */
+.car .who{align-items:center}
+.car .who .slogo{flex:none;width:40px;height:40px;border-radius:50%;background:#EDEDED;display:inline-flex;align-items:center;justify-content:center;color:#9B948E}
+.car .who .slogo svg{width:20px;height:20px}
+.car .who span:not(.slogo){font-size:12px;line-height:16px;color:#9B948E}
+/* tablet nav and footer follow mobile: Get app only */
+@media (max-width:1023px){
+.bar>.btn.ghost,.bar>.btn.pri:not(.navapp){display:none}
+.bar .navapp{display:inline-flex}
+.foot .acct{display:none}
+.foot .getapp{background:var(--grad);box-shadow:none}
+.foot .getapp svg{color:#fff}
+}
+@media (max-width:1023px) and (hover:hover) and (pointer:fine){.foot .getapp:hover{background:var(--grad);filter:brightness(1.05)}}
+
+.backers{flex-direction:column;gap:16px;margin-top:48px}
+.backers span{font-size:14px;line-height:20px}
+.backers .row{display:flex;align-items:center;justify-content:center;gap:40px}
+.backers img{height:80px;width:auto}
+@media (max-width:639px){.backers{margin-top:40px;gap:12px}.backers .row{gap:32px}.backers img{height:64px}}
+.foot .qr{padding:12px 24px 12px 12px;gap:16px}
+.foot .qr img.code{width:112px;height:112px;padding:0;border:0}
+.foot .qr b{font-size:16px;line-height:24px}
+.foot .qr small{font-size:14px;line-height:20px}
+.foot .soc{gap:20px}
+.foot .soc a{color:#9B948E;transition:color 200ms ease,filter 200ms ease,opacity 200ms ease}
+.foot .soc .sdmark img{height:28px;filter:grayscale(1) brightness(1.6);opacity:.75;transition:filter 200ms ease,opacity 200ms ease}
+.foot .soc .fb svg{width:28px;height:28px}
+.foot .soc a:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:4px}
+.foot .soc .sdmark:focus-visible img{filter:none;opacity:1}
+.foot .soc .fb:focus-visible{color:#1877F2}
+@media (hover:hover) and (pointer:fine){
+.foot .soc .sdmark:hover{opacity:1}
+.foot .soc .sdmark:hover img{filter:none;opacity:1}
+.foot .soc .fb:hover{color:#1877F2}
+}
+
+.backers{gap:12px;margin-top:40px}
+.backers span{font-size:12px;line-height:16px}
+.backers .row{gap:24px}
+.backers img{height:48px}
+@media (max-width:639px){.backers{margin-top:32px;gap:8px}.backers .row{gap:20px}.backers img{height:40px}}
+/* both social icons rest in the same grey (#9B948E) and show their own colours on hover */
+.foot .soc a{color:#9B948E}
+.foot .soc .sdmark{position:relative}
+.foot .soc .sdmark .sdmask{position:absolute;inset:0;background-color:currentColor;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;transition:opacity 200ms ease}
+.foot .soc .sdmark img{height:28px;filter:none;opacity:0;transition:opacity 200ms ease}
+.foot .soc .sdmark:focus-visible img{opacity:1}
+.foot .soc .sdmark:focus-visible .sdmask{opacity:0}
+@media (hover:hover) and (pointer:fine){
+.foot .soc .sdmark:hover img{opacity:1;filter:none}
+.foot .soc .sdmark:hover .sdmask{opacity:0}
+}
+/* On my own hero: a QR that scans easily from a screen, still narrower than the Create account button */
+.hero .qr{padding:8px 20px 8px 8px;gap:16px}
+.hero .qr img.code{width:96px;height:96px;padding:4px}
+
+.hero.only .qr{border-color:var(--line);box-shadow:none}
+.launch .qr{padding:8px 20px 8px 8px;gap:16px}
+.launch .qr img.code{width:96px;height:96px;padding:4px}
+.car .who .slogo .lucide{stroke:currentColor;color:#9B948E}
+
 a{color:inherit}a:hover{color:#E32E0F}
 html{scroll-padding-top:96px}
 .gate{min-height:calc(100svh - var(--nav))}

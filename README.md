@@ -34,6 +34,8 @@ assets/
   fonts/                      Poppins 400 / 500 / 600 (woff2)
   icons/                      Custom cursor (cursor-64.png, cursor-128.png)
   images/
+    affiliations/             DOST and DICT logos ("Supported by" row on the gateway), Serial Disruptors logo (footer)
+    app-qr.webp               QR code to get the app (footer, own.html hero)
     app-screens/              App screenshots shown in the hero phones (digest.webp, home.webp)
     brand/                    Wordmark pieces (wordmark-*.webp) and the logo mark (logo-mark.png)
     illustrations/            Gateway card illustrations (school, rocket, compass)
@@ -46,9 +48,9 @@ assets/
 
 - **Smooth scrolling:** uses [Lenis](https://github.com/darkroomengineering/lenis) 1.1.13, loaded from unpkg (`https://unpkg.com/lenis@1.1.13/dist/lenis.min.js`).
   > **Note for devs:** for production, bundle Lenis locally (for example `npm i lenis@1.1.13`, or self-host the file) instead of loading it from unpkg. If the script fails to load, the page still works with normal scrolling.
-- **Header:** hides when you scroll down and shows again when you scroll up.
+- **Header:** hides when you scroll down and shows again when you scroll up. Below 1024px (tablet and mobile) the header and footer show only "Get app"; web shows Log in and Create account.
 - **Message sections (`.tag`):** stay pinned in the middle of the screen while each word lights up, then scroll on. Under `prefers-reduced-motion`, nothing pins and the text shows fully lit.
-- **Partner logos:** the ticker, the "View all" grid and the hover labels.
+- **Partner logos:** the ticker with hover labels (the "View all" grid was removed; its script is guarded and does nothing).
 - **App cards:** they expand and collapse.
 - **FAQ:** an accordion.
 - **Contact form** (`#lead` on `school.html`):
@@ -59,10 +61,11 @@ assets/
 
 These are placeholders. The full request list is here: https://claude.ai/artifact/MuNzntMQ6i74cygSYtj7oS
 
-1. **Teacher quotes:** the 12 quotes in "What teachers say" on `school.html` are real, from training feedback forms, and show the teacher's position only (no names, for privacy). Confirm with the Product Head that this is enough before launch. Student quotes on `own.html` show year level only.
-2. **Get app:** App Store and Google Play links. Every "Get app" button points to the web app for now.
-3. **QR code:** a real QR image for the footer and `own.html`. The current pattern is decorative.
-4. **Log in / Create account:** confirm whether they should open specific screens. They point to the web app's home page for now.
-5. **Privacy and Terms:** the URLs. The links are `#` for now.
-6. **Contact form:** where submissions should go.
-7. **Explore FAQ:** approval of the updated partner school answer.
+1. **Quote cards:** the quotes in "What schools say" (`school.html`) and "Learners like you" (`own.html`) are real. They show the position or year level and the school name, with no personal names. The round school logo is a placeholder (`.slogo`) until the school logos arrive. Confirm with the Product Head before launch.
+2. **Get app:** App Store and Google Play links. Every "Get app" button points to the web app home for now.
+3. **Log in / Create account:** confirm whether they should open specific screens. They point to the web app home for now.
+4. **Contact form:** where submissions should go. The "I'm interested to learn more" button validates and shows a thank-you message, but sends nothing.
+5. **QR code:** the real QR image is in. Confirm where it should lead (store page or a smart link).
+6. **Explore FAQ:** approval of the updated partner school answer.
+
+Done: Privacy (`https://app.startupreneurship.online/privacy`) and Terms (`https://app.startupreneurship.online/terms`), About us and every "Serial Disruptors" mention (`https://www.serialdisruptors.ph/`), every "DisruptorX" mention (`https://www.serialdisruptors.ph/disruptorx`), and the footer Facebook icon (`https://www.facebook.com/startupreneur.ph`).
