@@ -59,13 +59,18 @@ assets/
 
 ## Still needed before launch
 
-These are placeholders. The full request list is here: https://claude.ai/artifact/MuNzntMQ6i74cygSYtj7oS
+The web dev adds these. Full notes: `landing-links-for-devs.md` in the design folder, and https://claude.ai/artifact/MuNzntMQ6i74cygSYtj7oS
 
-1. **Quote cards:** the quotes in "What schools say" (`school.html`) and "Learners like you" (`own.html`) are real. They show the position or year level and the school name, with no personal names. The round school logo is a placeholder (`.slogo`) until the school logos arrive. Confirm with the Product Head before launch.
-2. **Get app:** App Store and Google Play links. Every "Get app" button points to the web app home for now.
-3. **Log in / Create account:** confirm whether they should open specific screens. They point to the web app home for now.
-4. **Contact form:** where submissions should go. The "I'm interested to learn more" button validates and shows a thank-you message, but sends nothing.
-5. **QR code:** the real QR image is in. Confirm where it should lead (store page or a smart link).
-6. **Explore FAQ:** approval of the updated partner school answer.
+1. **Contact form:** connect it to GoHighLevel so each entry becomes a lead for the sales team. Every field is required. On submit the button shows "Submitting", then "Submitted" with a tick, and stays disabled. No thank-you screen; one form per visit, a refresh allows another. If sending fails, the button comes back and a red line reads "Couldn't send. Check your connection and try again." (add `?fail=1` to the URL to preview it). No consent checkbox.
+2. **Get app:** add the App Store and Google Play links. Every "Get app" button points to the web app home for now.
+3. **QR code:** the current one works (it opens the App Store or Google Play). Swap in a high-quality image.
+4. **Log in / Create account:** link to the app's auth page.
+5. **Privacy and Terms:** add them on the live site (`https://app.startupreneurship.online/privacy`, `/terms`).
 
-Done: Privacy (`https://app.startupreneurship.online/privacy`) and Terms (`https://app.startupreneurship.online/terms`), About us and every "Serial Disruptors" mention (`https://www.serialdisruptors.ph/`), every "DisruptorX" mention (`https://www.serialdisruptors.ph/disruptorx`), and the footer Facebook icon (`https://www.facebook.com/startupreneur.ph`).
+Done: About us and every "Serial Disruptors" mention (`https://www.serialdisruptors.ph/`), every "DisruptorX" mention (`https://www.serialdisruptors.ph/disruptorx`), and the footer Facebook icon (`https://www.facebook.com/startupreneur.ph`).
+
+## UX decisions
+
+- **Quote cards use a school icon, not school logos.** Many school logos are too detailed to read at this size. Cards show the position or year level and the school name, never a personal name.
+- **No consent checkbox on the form:** filling it in means the visitor wants to be contacted.
+- **Partner school FAQ:** the sales team sets a presentation meeting with the person who fills in the form. Copy points to the form, not a call.

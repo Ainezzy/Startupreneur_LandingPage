@@ -258,8 +258,8 @@ document.documentElement.classList.add('js');
       bad(form['f-size'],!form['f-size'].value);if(form['f-msg'])bad(form['f-msg'],!form['f-msg'].value.trim());
       var ok=document.getElementById('f-ok');if(vis(ok)&&!ok.checked){form.querySelector('.cerr').classList.add('show');if(!first)first=ok}
       if(first){first.focus();return}
-      var b=document.getElementById('send');b.disabled=true;b.querySelector('span').textContent='Sending';
-      setTimeout(function(){form.closest('.formcard').innerHTML='<div class="sent" role="status" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><b>Request sent</b><span>Our team will reach out to book the call. (Prototype: nothing was sent.)</span></div>';document.querySelector('.formcard .sent').focus()},700);
+      var b=document.getElementById('send'),er=document.getElementById('send-error');if(er)er.classList.remove('show');b.disabled=true;b.classList.add('is-loading');b.setAttribute('aria-busy','true');b.querySelector('span').textContent='Submitting';
+      setTimeout(function(){b.classList.remove('is-loading');b.removeAttribute('aria-busy');if(!navigator.onLine||/[?&]fail\b/.test(location.search)){b.disabled=false;b.querySelector('span').textContent='I\'m interested to learn more';if(er)er.classList.add('show');return}b.classList.add('is-sent');b.querySelector('span').textContent='Submitted';var st=document.getElementById('send-status');if(st)st.textContent='Submitted. Our sales team will reach out to set a presentation meeting.'},900);
     });
   }
 })();
