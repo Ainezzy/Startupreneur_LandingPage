@@ -248,19 +248,18 @@ document.documentElement.classList.add('js');
   if(form){
     var chips=[].slice.call(form.querySelectorAll('#gchips button'));
     chips.forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');c.closest('.fld').classList.remove('bad')})});
-    form.querySelectorAll('input,select').forEach(function(el){['input','change'].forEach(function(ev){el.addEventListener(ev,function(){var f=el.closest('.fld');if(f)f.classList.remove('bad');if(el.id==='f-ok'){var ce=form.querySelector('.cerr');if(ce)ce.classList.remove('show')}})})});
+    form.querySelectorAll('input,select,textarea').forEach(function(el){['input','change'].forEach(function(ev){el.addEventListener(ev,function(){var f=el.closest('.fld');if(f)f.classList.remove('bad');if(el.id==='f-ok'){var ce=form.querySelector('.cerr');if(ce)ce.classList.remove('show')}})})});
     function vis(el){return el&&el.offsetParent!==null}
     form.addEventListener('submit',function(e){
       e.preventDefault();var first=null;
       function bad(el,c){if(!vis(el))return;if(c){el.closest('.fld').classList.add('bad');if(!first)first=el}}
       bad(form['f-name'],!form['f-name'].value.trim());bad(form['f-role'],!form['f-role'].value);
-      bad(form['f-school'],!form['f-school'].value.trim());bad(form['f-email'],!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form['f-email'].value.trim()));
-      if(chips.length&&vis(chips[0]))bad(chips[0],!chips.some(function(c){return c.getAttribute('aria-pressed')==='true'}));
-      bad(form['f-size'],!form['f-size'].value);
+      bad(form['f-school'],!form['f-school'].value.trim());bad(form['f-email'],!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form['f-email'].value.trim()));if(form['f-phone'])bad(form['f-phone'],!/^\+?[\d\s()-]{7,20}$/.test(form['f-phone'].value.trim()));if(chips.length&&vis(chips[0]))bad(chips[0],!chips.some(function(c){return c.getAttribute('aria-pressed')==='true'}));
+      bad(form['f-size'],!form['f-size'].value);if(form['f-msg'])bad(form['f-msg'],!form['f-msg'].value.trim());
       var ok=document.getElementById('f-ok');if(vis(ok)&&!ok.checked){form.querySelector('.cerr').classList.add('show');if(!first)first=ok}
       if(first){first.focus();return}
       var b=document.getElementById('send');b.disabled=true;b.querySelector('span').textContent='Sending';
-      setTimeout(function(){form.closest('.formcard').innerHTML='<div class="sent" role="status" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><b>Request sent</b><span>Our team will email you to book the call. (Prototype: nothing was sent.)</span></div>';document.querySelector('.formcard .sent').focus()},700);
+      setTimeout(function(){form.closest('.formcard').innerHTML='<div class="sent" role="status" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg><b>Request sent</b><span>Our team will reach out to book the call. (Prototype: nothing was sent.)</span></div>';document.querySelector('.formcard .sent').focus()},700);
     });
   }
 })();

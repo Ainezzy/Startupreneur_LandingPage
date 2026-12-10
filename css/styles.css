@@ -955,6 +955,10 @@ section.tag .tagline,section.tag .tagline.wide{max-width:960px;margin:0 auto;pad
 .launch .qr img.code{width:96px;height:96px;padding:4px}
 .car .who .slogo .lucide{stroke:currentColor;color:#9B948E}
 
+.fld textarea{font:inherit;font-size:16px;line-height:24px;min-height:112px;padding:12px;border-radius:12px;border:1px solid var(--line-2);background:#fff;color:var(--ink);width:100%;resize:vertical;transition:border-color 300ms var(--ease),box-shadow 300ms var(--ease)}
+.fld textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.fld.bad textarea{border-color:var(--err);box-shadow:0 0 0 1px var(--err);background-color:var(--err-bg)}
+
 a{color:inherit}a:hover{color:#E32E0F}
 html{scroll-padding-top:96px}
 .gate{min-height:calc(100svh - var(--nav))}
