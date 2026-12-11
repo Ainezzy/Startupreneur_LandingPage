@@ -4,7 +4,7 @@ This is the static landing page for Startupreneur. It's plain HTML, CSS and Java
 
 Design prototype: https://claude.ai/artifact/GxMaPjHzCHv9XqfFi3ttdD
 
-**Frontend devs: start with [`HANDOFF.md`](HANDOFF.md).**
+**Frontend devs: start with [`landing_page.md`](landing_page.md).**
 
 ## Run it locally
 
@@ -58,11 +58,11 @@ assets/
 - **FAQ:** an accordion.
 - **Contact form** (`#lead` on `school.html`):
   - It validates the fields on the page, then the button shows "Submitting" and "Submitted". There is no thank-you screen.
-  - **It does not send data anywhere yet.** See `HANDOFF.md`.
+  - **It does not send data anywhere yet.** See `landing_page.md`.
 
 ## Still needed before launch
 
-The web dev adds these. Full notes: [`HANDOFF.md`](HANDOFF.md).
+The web dev adds these. Full notes: [`landing_page.md`](landing_page.md).
 
 1. **Contact form:** connect it to GoHighLevel so each entry becomes a lead for the sales team. Every field is required. On submit the button shows "Submitting", then "Submitted" with a tick, and stays disabled. No thank-you screen; one form per visit, a refresh allows another. If sending fails, the button comes back and a red line reads "Couldn't send. Check your connection and try again." (add `?fail=1` to the URL to preview it). No consent checkbox.
 2. **Get app:** add the App Store and Google Play links. Every "Get app" button points to the web app home for now.
