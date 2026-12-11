@@ -975,6 +975,15 @@ section.tag .tagline,section.tag .tagline.wide{max-width:960px;margin:0 auto;pad
 .serr.show{display:block}
 
 a{color:inherit}a:hover{color:#E32E0F}
+/* 404 page (Option A, picked 2026-12-11) */
+.nf{min-height:calc(100svh - var(--nav));box-sizing:border-box;padding-top:96px;padding-bottom:120px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.nf .code{display:inline-flex;font-size:12px;line-height:16px;font-weight:600;letter-spacing:.04em;color:var(--brand);background:#FFEFED;padding:4px 12px;border-radius:999px;margin-bottom:16px}
+.nf h1{margin:0;font-size:48px;line-height:48px;font-weight:600;letter-spacing:-.02em;text-wrap:balance;max-width:680px}
+.nf .lead{margin:16px auto 0;max-width:520px;font-size:18px;line-height:28px;text-wrap:pretty}
+.nf .acts{display:flex;gap:12px;justify-content:center;margin-top:32px}
+.nf .acts .btn .lucide{stroke:currentColor;fill:none;stroke-width:2}
+.btn.pri.dark{background:var(--ink)}
+@media (max-width:639px){.nf{padding-top:56px;padding-bottom:72px}.nf h1{font-size:30px;line-height:36px}.nf .lead{font-size:16px;line-height:24px}.nf .acts{width:100%}.nf .acts .btn{width:100%}}
 html{scroll-padding-top:96px}
 .gate{min-height:calc(100svh - var(--nav))}
 .lgwall.open{gap:16px}
